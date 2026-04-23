@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog dos Caneludos</title>
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,400;0,600;0,700;1,400&family=Barlow+Condensed:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ════ TOPO: LOGO CENTRALIZADA ════ -->
+  <div class="top-logo">
+    <a href="index.html" class="logo-area">
+      <div class="logo-text">
+        <span class="top">Blog dos Caneludos</span>
+        <span class="sub">Futebol do jeito certo</span>
+      </div>
+    </a>
+  </div>
+
+  <!-- ════ NAVBAR VERDE HORIZONTAL ════ -->
+  <header>
+    <nav>
+      <ul>
+        <li><button class="nav-btn" id="menuToggle">☰ Menu</button></li>
+        <li class="nav-spacer"></li>
+        <li><a href="sobre.html" class="nav-link">Sobre</a></li>
+      </ul>
+    </nav>
+    <!-- Dropdown fora do ul, filho direto do header -->
+    <div class="nav-dropdown" id="navDropdown">
+      <div class="dropdown-col">
+        <p class="dropdown-cat">Futebol BR</p>
+        <a href="brasileirao.html">Brasileirão</a>
+        <a href="cdb.html">Copa do Brasil</a>
+        <a href="SerieB.html">Série B</a>
+        <a href="Estaduais.html">Estaduais</a>
+      </div>
+      <div class="dropdown-col">
+        <p class="dropdown-cat">Sul-americano</p>
+        <a href="liberta.html">Copa Libertadores</a>
+        <a href="sula.html">Copa Sul-Americana</a>
+      </div>
+      <div class="dropdown-col">
+        <p class="dropdown-cat">Futebol Mundial</p>
+        <a href="uefaCL.html">Champions League</a>
+        <a href="uefaEL.html">Europa League</a>
+        <a href="PL.html">Premier League</a>
+        <a href="Laliga.html">La Liga</a>
+        <a href="SeriaA.html">Serie A</a>
+      </div>
+      <div class="dropdown-col">
+        <p class="dropdown-cat">Mercado</p>
+        <a href="mercado.html">Transferências</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ════ CONTEÚDO PRINCIPAL ════ -->
+   <main class="page-main">
+
+  <!-- TÍTULO DA PÁGINA -->
+  <section class="categoria-topo">
+    <h1>Brasileirão</h1>
+    <p>Últimas notícias, resultados e análises do Campeonato Brasileiro</p>
+  </section>
+
+  <!-- LISTA DE NOTÍCIAS -->
+  <section class="lista-noticias">
+
+    <a href="noticia1.html" class="noticia-item">
+      <img src="imagens/flaXpal.jpg">
+      <div>
+        <h2>Flamengo vence e Palmeiras Também e matém liderança</h2>
+        <p> Palmeiras venceu o Vitória mas ver Flamengo ameaçando a liderança após a crescente perfomace do time rubro negro de Lèo Jardim.</p>
+        <span>Atualizado há 1 hora</span>
+      </div>
+    </a>
+
+    <a href="noticia2br.html" class="noticia-item">
+      <img src="imagens/noticia2br.jpg">
+      <div>
+        <h2>Rodada cheia de gols agita o Brasileirão</h2>
+        <p>Times ofensivos dominaram a rodada com placares elásticos.</p>
+        <span>Hoje</span>
+      </div>
+    </a>
+
+    <a href="#" class="noticia-item">
+      <img src="imagens/.jpg">
+      <div>
+        <h2>Clássico termina empatado e gera polêmica</h2>
+        <p>Arbitragem volta a ser tema após decisões controversas.</p>
+        <span>Ontem</span>
+      </div>
+    </a>
+
+  </section>
+
+</main>
+
+  <!-- ════ FOOTER ════ -->
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <p class="footer-links-label">Links úteis</p>
+        <ul class="footer-links">
+          <li><a href="https://ge.globo.com/" target="_blank">GE Globo</a></li>
+          <li><a href="https://cazetv.com.br/" target="_blank">CazéTV</a></li>
+        </ul>
+      </div>
+      <p class="footer-copy">&copy; 2026 Blog dos Caneludos.<br>Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navDropdown = document.getElementById('navDropdown');
+    menuToggle.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const isOpen = navDropdown.classList.contains('open');
+      navDropdown.classList.toggle('open', !isOpen);
+      menuToggle.classList.toggle('active', !isOpen);
+    });
+    document.addEventListener('click', () => {
+      navDropdown.classList.remove('open');
+      menuToggle.classList.remove('active');
+    });
+    navDropdown.addEventListener('click', (e) => e.stopPropagation());
+  </script>
+</body>
+</html>
